@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /api/items/bulk
+Disallow: /*?custitem
+Disallow: /*?custitemdishsafe
+Disallow: /*?pricelevel
+Disallow: /*?hrc=
+Disallow: /*?brand=
+Disallow: /*?blade-material=
+Disallow: /*?knife-collection=
+Disallow: /*custcol_sca_line_id=
+Disallow: /*pr_rd_page=
+
+Sitemap: https://www.korin.com/sitemap_www.korin.com_Index.xml
+

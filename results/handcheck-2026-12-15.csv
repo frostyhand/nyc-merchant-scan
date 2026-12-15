@@ -1,0 +1,9 @@
+item,site,panel,coded,hand_verdict,note
+terms,bklynlarder.com,nyc_independent,conditional,agent_rule,"Section 14 Agent Terms: agents must name themselves in the user agent (Agent/[name]), must not mimic humans or solve CAPTCHAs; also bans AI tools such as agentic AI from accessing the Services"
+terms,thesill.com,nyc_independent,permitted,agent_rule,"Purchases Made by AI Agents: agents may browse and buy; shopper is responsible for the agent"
+terms,etsy.com,nyc_based,conditional,agent_rule,"Automated Agent access counts as the user's use of the Services; right to block any agent (read from archive copy)"
+terms,renttherunway.com,nyc_based,ban,not_agent_rule,"scraping ban that names artificial intelligence tools; not about shopping agents"
+terms,zola.com,nyc_based,allowlist,not_agent_rule,"'Authorized Agent' is a human legally authorised to act for the user"
+price,partnerscoffee.com,nyc_independent,markup_lower x3,misread,"page shows the markup price (e.g. $17.00); script read a $30 element elsewhere"
+price,bklynlarder.com,nyc_independent,markup_lower,excluded,"item sold out on 15 Dec, no price shown"
+price,bonobos.com,nyc_based,markup_higher x3,real,"JSON-LD Offer price 49.00 USD; page shows was $99, now $34.30 (checked in browser 15 Dec)"

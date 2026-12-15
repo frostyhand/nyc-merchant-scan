@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /wp-admin/
+allow: /wp-includes/
+Disallow: /my-account/
+allow: /wp-content/plugins/
+allow: /wp-content/cache/
+allow: /wp-content/themes/
+allow: /wp-includes/js/
+Disallow: /trackback/
+Disallow: /checkout/
+Disallow: /checkout/order-received/
+Disallow: /cart/
+Disallow: /*add-to-cart=*

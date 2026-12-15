@@ -1,0 +1,125 @@
+    ## Enable robots.txt rules for all crawlers
+User-agent: *
+
+## Do not crawl search pages and not-SEO optimized catalog links
+Disallow: /catalog/
+Disallow: /catalogsearch/
+Disallow: /catalogsearch/result/index/
+Disallow: /strandsearch/
+Disallow: /customsearch/
+Disallow: /catalog/product_compare/
+Disallow: /catalog/category/view/
+Disallow: /catalog/category/view/id/*
+Disallow: /catalog/product/view/*
+Disallow: /catalog/category/view/s/preorders/id/1666/
+Disallow: /pub/media/catalog/product/cache/*
+Disallow: /aw_ctq/quoteList/
+Disallow: /search/
+Disallow: /pub/media/catalog/product/cache/
+Disallow: /shippingtracking
+Disallow: /app/
+Disallow: /review/
+
+## GENERAL MAGENTO SETTINGS
+Disallow: /404/
+Disallow: /app/
+Disallow: /downloader/
+Disallow: /errors/
+Disallow: /includes/
+Disallow: /lib/
+Disallow: /dev/
+Disallow: /bin/
+Disallow: /pkginfo/
+Disallow: /shell/
+Disallow: /var/
+Disallow: /cgi-bin/
+Disallow: /cleanup.php
+Disallow: /apc.php
+Disallow: /memcache.php
+Disallow: /phpinfo.php
+Disallow: /magmi/
+Disallow: /report/
+Disallow: /phpserver/
+Disallow: /pub/
+
+## Do not crawl common Magento files
+Disallow: /api.php
+Disallow: /cron.php
+Disallow: /cron.sh
+Disallow: /error_log
+Disallow: /get.php
+Disallow: /install.php
+Disallow: /LICENSE.html
+Disallow: /LICENSE.txt
+Disallow: /LICENSE_AFL.txt
+Disallow: /README.txt
+Disallow: /RELEASE_NOTES.txt
+
+## Do not crawl checkout and user account pages
+Disallow: /checkout/
+Disallow: /checkout/cart/
+Disallow: /customer/
+Disallow: /customer/account/
+Disallow: /customer/account/login/
+Disallow: /customer/account/create/*
+Disallow: /customer/account/login/referer/*
+Disallow: /wishlist*
+Disallow: /customer/account/login/referer
+Disallow: /catalog/product_compare/index/
+Disallow: /customer/account/create/
+Disallow: /customer/account/forgotpassword/
+
+## Do not crawl development files and folders: CVS, svn directories and dump files
+Disallow: /CVS
+Disallow: /*.svn$
+Disallow: /*.idea$
+Disallow: /*.sql$
+Disallow: /*.tgz$
+Disallow: /*.php$
+Disallow: /*.psd$
+
+## Do not Crawl Parameter URLs
+Disallow: /aw_et_venue_id=
+Disallow: /?color=
+Disallow: /?condition=
+Disallow: /?cover_type=
+Disallow: /?format=
+Disallow: /?has_video=
+Disallow: /?is_signed=
+Disallow: /?manufacturer=
+Disallow: /?price=
+Disallow: /?size=
+Disallow: /?just_arrived=
+Disallow: /?cate=
+Disallow: /?q=
+Disallow: /*?page=
+Disallow: /?p=
+Disallow: /*?*
+
+## Allow SiteAuditBot 
+User-agent: SiteAuditBot
+Allow: /
+
+# Google Crawlers Setup
+User-agent: Googlebot
+Disallow:
+
+User-agent: Googlebot-Image
+Disallow:
+
+# Allow SortSite Desktop scanning tool
+User-agent: SortSite
+Allow: /
+
+User-agent: PowerMapper
+Allow: /
+
+User-agent: Bingbot
+Crawl-delay: 10
+
+User-agent: Applebot
+Crawl-delay: 10
+
+
+## Sitemap
+Sitemap: https://www.strandbooks.com/sitemap.xml

@@ -1,0 +1,76 @@
+User-agent: *
+Disallow: /account
+Disallow: /my-account
+Disallow: /ajax
+Disallow: /ajaxcontent
+Disallow: /api
+Disallow: /cart
+Disallow: /checkout
+Disallow: /logout
+Disallow: /virtual-tryon
+Disallow: /preview
+Disallow: /cms
+Disallow: /rx-upload
+Disallow: /pd-upload
+Disallow: /atc/*
+Disallow: /prescription/*
+Disallow: /appointments/eye-exams/
+Disallow: /appointments/cancel
+Allow: /appointments/eye-exams/booking/
+Crawl-delay: 30
+
+User-agent: 008
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: CazoodleBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: EtaoSpider
+Disallow: /
+
+User-agent: Gigabot
+Disallow: /
+
+User-agent: ImageSift bot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: PiplBot
+Disallow: /
+
+User-agent: Updownerbot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: dotbot/1.0
+Disallow: /
+
+User-agent: magpie-crawler
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: omgilibot
+Disallow: /
+
+User-agent: peer39_crawler/1.0
+Disallow: /
+
+User-agent: voltron
+Disallow: /
+
+Sitemap: https://www.warbyparker.com/sitemap.xml

@@ -1,0 +1,119 @@
+User-agent: DOC
+Disallow: /
+
+User-agent: Download Ninja
+Disallow: /
+
+User-agent: Fetch
+Disallow: /
+
+User-agent: Gigabot
+Disallow: /
+
+User-agent: grub-client
+Disallow: /
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: k2spider
+Disallow: /
+
+User-agent: larbin
+Disallow: /
+
+User-agent: libwww
+Disallow: /
+
+User-agent: linko
+Disallow: /
+
+User-agent: Microsoft.URL.Control
+Disallow: /
+
+User-agent: MSIECrawler
+Disallow: /
+
+User-agent: NPBot
+Disallow: /
+
+User-agent: Offline Explorer
+Disallow: /
+
+User-agent: sitecheck.internetseer.com
+Disallow: /
+
+User-agent: SiteSnagger
+Disallow: /
+
+User-agent: Teleport
+Disallow: /
+
+User-agent: TeleportPro
+Disallow: /
+
+User-agent: Teoma
+Disallow: /
+
+User-agent: twiceler
+Disallow: /
+
+User-agent: UbiCrawler
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: WebReaper
+Disallow: /
+
+User-agent: WebStripper
+Disallow: /
+
+User-agent: WebZIP
+Disallow: /
+
+User-agent: wget
+Disallow: /
+
+User-agent: Xenu
+Disallow: /
+
+User-agent: Zao
+Disallow: /
+
+User-agent: Zealbot
+Disallow: /
+
+User-agent: ZyBORG
+Disallow: /
+
+#
+
+User-agent: *
+Disallow: /meta/
+Disallow: terms-of-use.html
+Disallow: privacy-policy.html
+Disallow: social-responsibility.html
+#
+Disallow: /*?*cgid=*
+Disallow: /*?*r_price=*
+Disallow: /*?*r_size=*
+Disallow: /*?*sz=*
+Disallow: /*?*srule=*
+Disallow: /*?*sort=
+Disallow: /*gridtype=
+Disallow: /*search=*
+Disallow: /*?*prefn6*
+Disallow: /*?*prefn7*
+Disallow: /*?*prefv5*
+Disallow: /*?*&*&*&*&*&*
+#
+Disallow: /*%7C*
+Disallow: /*%7c*
+Disallow: /*|*
+#
+Disallow: /on/demandware.store/
+Allow: /on/demandware.store/Sites-madewellUS-Site/default/Resale-Modal
+
+Sitemap: https://www.madewell.com/sitemap_index.xml

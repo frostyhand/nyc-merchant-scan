@@ -1,0 +1,23 @@
+User-agent: Googlebot
+Disallow:
+
+User-agent: Googlebot-Image
+Disallow:
+
+User-agent: *
+Disallow: /on/demandware.store/
+Disallow: /wishlist*
+Disallow: /search*
+Disallow: /cart*
+Disallow: /*password-reset*
+Disallow: /*Checkout*
+Disallow: /*checkout*
+Disallow: /*orderconfirmation*
+Disallow: /register*
+Disallow: /test-page/
+Disallow: /*account*
+Disallow: /*AddPayment*
+Disallow: /*AddAddress*
+
+Sitemap: https://www.rag-bone.com/sitemap_index.xml
+Sitemap: https://www.rag-bone.com/en-gb/sitemap_index.xml

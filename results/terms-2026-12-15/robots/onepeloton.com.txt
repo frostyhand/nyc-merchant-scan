@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /delivery/
+Disallow: /orderhistory/
+Disallow: /mymembership/
+Disallow: /calculator/results/
+Disallow: /authlogin
+Disallow: /_next/data/
+
+Sitemap: https://www.onepeloton.com/sitemap.xml

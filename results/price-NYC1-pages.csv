@@ -1,0 +1,173 @@
+wave,site,panel,url,verdict,markup_source,markup,shown,diff,diff_pct,raw_vs_rendered_differ,sale_shown,sale_in_markup,agent_access_differs,agent_blocked_only,agent_price_differs,shown_text,h1,valid_until_passed
+NYC1,barnesandnoble.com,nyc_based,https://www.barnesandnoble.com/w/security-policies-and-regional-dynamics-in-the-asia-pacific-pawel-behrendt/1152075038,match_variant,raw,233.99,64.99,169.0,260.0,False,False,False,False,False,False,$64.99,"Security Policies and Regional Dynamics in the Asia-Pacific: Trilateral Interactions between the US, China, and Japan",
+NYC1,barnesandnoble.com,nyc_based,https://www.barnesandnoble.com/w/architektur-und-stadt-im-spiegel-der-karikatur-andri-gerber/1152184198,match,raw,38.0,38,0.0,0.0,False,False,False,False,False,False,$38.00,Architektur und Stadt im Spiegel der Karikatur: Eine unvollkommene Geschichte der Architektur,
+NYC1,barnesandnoble.com,nyc_based,https://www.barnesandnoble.com/w/business-ethics-the-competitive-advantage-of-trust-and-reputation-john-walsh/1152261487,match,raw,150.0,150,0.0,0.0,False,False,False,False,False,False,$150.00,Business Ethics - The Competitive Advantage of Trust and Reputation: The Competitive Advantage of Trust and Reputation,
+NYC1,bklynlarder.com,nyc_independent,https://www.bklynlarder.com/products/cravero-parmigiano-reggiano,match,raw,9.25,9.25,0.0,0.0,False,False,False,False,False,False,$9.25,Cravero Parmigiano Reggiano,
+NYC1,bklynlarder.com,nyc_independent,https://www.bklynlarder.com/products/mashed-potatoes,markup_lower,raw,30.0,55,-25.0,-45.5,False,False,False,False,False,False,$55.00,Mashed Potatoes,
+NYC1,bklynlarder.com,nyc_independent,https://www.bklynlarder.com/products/grilled-cheese-sandwich,match,raw,14.0,14,0.0,0.0,False,False,False,False,False,False,$14.00,Brioche Grilled Cheese Sandwich,
+NYC1,aliceandolivia.com,nyc_based,https://www.aliceandolivia.com/products/julius-tier-slv-tunic-top-mint-kelly,match,raw,295.0,295,0.0,0.0,False,False,False,False,False,False,$295.00,JULIUS TIER SLV TUNIC TOP,
+NYC1,aliceandolivia.com,nyc_based,https://www.aliceandolivia.com/products/hannon-tie-ft-btn-dwn-off-white-blue-iris,match,raw,118.0,118,0.0,0.0,False,True,False,False,False,False,$118.00,HANNON TIE FRONT BLOUSE,
+NYC1,aliceandolivia.com,nyc_based,https://www.aliceandolivia.com/products/mclaine-ls-cropped-blouse-fly-away,match,raw,158.0,158,0.0,0.0,False,True,False,False,False,False,$158.00,MCLAINE CROPPED BLOUSE,
+NYC1,blackfoxcoffee.com,nyc_independent,https://blackfoxcoffee.com/products/black-fox-mug,match,raw,25.0,25,0.0,0.0,False,False,False,False,False,False,$25.00,Black Fox Mug,False
+NYC1,blackfoxcoffee.com,nyc_independent,https://blackfoxcoffee.com/products/black-fox-gift-subscription-12-months,match,raw,288.0,288,0.0,0.0,False,False,False,False,False,False,$288.00,Black Fox Gift Subscription (12 months),False
+NYC1,blackfoxcoffee.com,nyc_independent,https://blackfoxcoffee.com/products/takesi-gesha-pb,match,raw,32.0,32,0.0,0.0,False,False,False,False,False,False,$32.00,Takesi Gesha PB,False
+NYC1,awaytravel.com,nyc_based,https://www.awaytravel.com/products/weekender-coast-blue,error,,,,,,,,,False,False,,,,
+NYC1,awaytravel.com,nyc_based,https://www.awaytravel.com/products/compression-packing-cubes-cherry-red,error,,,,,,,,,False,False,,,,
+NYC1,awaytravel.com,nyc_based,https://www.awaytravel.com/products/signature-weekender-coast-blue,match,raw,278.0,278,0.0,0.0,False,False,False,False,False,False,$278,Signature Weekender,
+NYC1,brooksbrothers.com,nyc_based,https://www.brooksbrothers.com/brooks-brothers-x-eye-junya-watanabe-man-blazer/ML00875.html,walled,,,,,,,,,True,False,,,,
+NYC1,brooksbrothers.com,nyc_based,https://www.brooksbrothers.com/gold-tone-pave-link-collar-necklace/LA00083.html,walled,,,,,,,,,True,False,,,,
+NYC1,brooksbrothers.com,nyc_based,https://www.brooksbrothers.com/gold-tone-mother-of-pearl-button-stud-earrings/WA00822.html,walled,,,,,,,,,True,False,,,,
+NYC1,brooklinen.com,nyc_based,https://www.brooklinen.com/products/super-plush-complete-get-ready-bundle,error,,,,,,,,,False,False,,,,
+NYC1,brooklinen.com,nyc_based,https://www.brooklinen.com/products/large-silk-scrunchies,match,rendered,29.75,29.75,0.0,0.0,,True,False,False,False,False,$29.75,Silk Scrunchie Set,
+NYC1,brooklinen.com,nyc_based,https://www.brooklinen.com/products/fabric-softener,match,rendered,16.15,16.15,0.0,0.0,,True,False,False,False,False,$16.15,Fabric Softener,
+NYC1,brosguitars.com,nyc_independent,https://brosguitars.com/products/grin-grin-1971-vinyl-lp,match,raw,9.0,9,0.0,0.0,False,False,False,False,False,False,$9.00,Grin – Grin (1971) – Vinyl LP,False
+NYC1,brosguitars.com,nyc_independent,https://brosguitars.com/products/fender-75-years-book,match,raw,50.0,50,0.0,0.0,False,False,False,False,False,False,$50.00,Fender 75 Years Book,False
+NYC1,brosguitars.com,nyc_independent,https://brosguitars.com/products/bongo-maffin-mamicita-12-promo-2002-lightyear-sony,match,raw,25.0,25,0.0,0.0,False,False,False,False,False,False,$25.00,"Bongo Maffin – Mamicita (12"" Promo, 2002, Lightyear/Sony)",False
+NYC1,bonobos.com,nyc_based,https://bonobos.com/products/performance-link-shorts-fern-green-0,markup_higher,raw,49.0,34.3,14.7,42.9,False,True,False,False,False,False,$34.30,Performance Link Shorts,
+NYC1,bonobos.com,nyc_based,https://bonobos.com/products/linen-blend-boardwalk-pant-ivory-linen-stripe-0,markup_higher,raw,69.0,48.3,20.7,42.9,False,True,False,False,False,False,$48.30,Linen Blend Boardwalk Pant,
+NYC1,bonobos.com,nyc_based,https://bonobos.com/products/corduroy-chino-chocolate-brown-0,markup_higher,raw,59.0,41.3,17.7,42.9,False,True,False,False,False,False,$41.30,Corduroy Chino,
+NYC1,caninestyles.com,nyc_independent,https://www.caninestyles.com/products/earth-animal-no-hide-chicken-chews-dog-treats-4-2-pack,match,raw,20.0,20,0.0,0.0,False,False,False,False,False,False,$20.00,"Earth Animal No Hide Chicken Chews Dog Treats, 4"", 2 Pack",
+NYC1,caninestyles.com,nyc_independent,https://www.caninestyles.com/products/cinopelca-harnesses-leads,match,raw,270.0,270,0.0,0.0,False,False,False,False,False,False,$270.00,"Cinopelca - Dog ""Harness Set"" - Italian Harness and Lead Set - 6 Color Options",
+NYC1,caninestyles.com,nyc_independent,https://www.caninestyles.com/products/canine-styles-cotton-canvas-signature-green-plaid-dog-bed,match,raw,200.0,200,0.0,0.0,False,False,False,False,False,False,$200.00,Canine Styles - Cotton Canvas - Signature Green Plaid - Dog Bed,
+NYC1,chelseagardencenter.com,nyc_independent,https://chelseagardencenter.com/products/holiday-spice-wreath,match,raw,57.5,57.5,0.0,0.0,False,False,False,False,False,False,$57.50,"""Holiday Spice"" Wreath",
+NYC1,chelseagardencenter.com,nyc_independent,https://chelseagardencenter.com/products/venus-fly-trap-1,match,raw,22.0,22,0.0,0.0,False,False,False,False,False,False,$22.00,Venus Fly Trap,
+NYC1,chelseagardencenter.com,nyc_independent,https://chelseagardencenter.com/products/tree-stand,match,raw,25.95,25.95,0.0,0.0,False,False,False,False,False,False,$25.95,Tree Stand,
+NYC1,districtdog.com,nyc_independent,https://districtdog.com/products/open-farm-gf-wild-ocean-rawmix,match,raw,29.99,29.99,0.0,0.0,False,False,False,False,False,False,$29.99,Open Farm GF Wild Ocean RawMix,
+NYC1,districtdog.com,nyc_independent,https://districtdog.com/products/amazing-versatile-leash,match,raw,44.5,44.5,0.0,0.0,False,False,False,False,False,False,$44.50,Amazing Versatile Leash,
+NYC1,districtdog.com,nyc_independent,https://districtdog.com/products/bocces-grazers-beef-carrot-jerky-sticks-4oz,match,raw,10.99,10.99,0.0,0.0,False,False,False,False,False,False,$10.99,Bocce's Grazers Beef & Carrot Jerky Sticks 4oz,
+NYC1,dahingplants.com,nyc_independent,https://www.dahingplants.com/products/option-set-476076-image-swatches-1,match,raw,30.0,30,0.0,0.0,False,False,False,False,False,False,$30.00,Choose Your Pot,
+NYC1,dahingplants.com,nyc_independent,https://www.dahingplants.com/products/large-aloe-vera,match,raw,60.0,60,0.0,0.0,False,True,False,False,False,False,$60.00,Large Aloe Vera,
+NYC1,dahingplants.com,nyc_independent,https://www.dahingplants.com/products/full-size-ficus-benjamina-1,match,raw,160.0,160,0.0,0.0,False,True,False,False,False,False,$160.00,Full Size Ficus Benjamina,
+NYC1,dagnedover.com,nyc_based,https://www.dagnedover.com/products/landon-carryall-in-onyx-satin-medium,error,,,,,,,,,False,False,,,,
+NYC1,dagnedover.com,nyc_based,https://www.dagnedover.com/products/super-soft-convertible-backpack-trench,match,rendered,145.0,145,0.0,0.0,,False,False,False,False,False,$145,Super Soft Convertible Backpack,
+NYC1,dagnedover.com,nyc_based,https://www.dagnedover.com/products/micah-crossbody-in-fire-escape,match,rendered,120.0,120,0.0,0.0,,False,False,False,False,False,$120,Micah neoprene Crossbody,
+NYC1,devocion.com,nyc_independent,https://www.devocion.com/products/pour-over-coffee-fundamentals-class,no_shown_price,raw,220.0,,,,False,,,False,False,,,POUR OVER COFFEE CLASS,False
+NYC1,devocion.com,nyc_independent,https://www.devocion.com/products/dark-chocolate-covered-coffee-beans,match,raw,23.5,23.5,0.0,0.0,False,False,False,False,False,False,$ 23.50 |,DARK CHOCOLATE COVERED COFFEE BEANS,False
+NYC1,devocion.com,nyc_independent,https://www.devocion.com/products/special-edition-coffee-red-barrel,match_variant,raw,26.46,28,-1.54,-5.5,False,False,False,False,False,False,$ 28.00 | 12oz,RED BARREL,False
+NYC1,friendlymantis.com,nyc_independent,https://friendlymantis.com/shop/toys/mobiles/7-steps-4-ladders/,match,raw,47.95,47.95,0.0,0.0,False,False,False,False,False,False,$47.95,7 Steps 4 Ladders,False
+NYC1,friendlymantis.com,nyc_independent,https://friendlymantis.com/shop/toys/handmade/duchess-hampershire/,match,raw,101.95,101.95,0.0,0.0,False,False,False,False,False,False,$101.95,Duchess Hampershire,False
+NYC1,friendlymantis.com,nyc_independent,https://friendlymantis.com/shop/toys/home-play/red-white-and-blue-spinner-target/,match,raw,19.95,19.95,0.0,0.0,False,False,False,False,False,False,$19.95,"Red, White, and Blue Spinner Target",False
+NYC1,fishseddy.com,nyc_based,https://www.fishseddy.com/products/forest-glass-storage-container-35oz,match,raw,10.0,10,0.0,0.0,False,False,False,False,False,False,$10.00,PH Glass Storage - Rectangular Forest (Large 35oz),
+NYC1,fishseddy.com,nyc_based,https://www.fishseddy.com/products/extra-fine-sugar-bowl-8-5oz,match,raw,23.0,23,0.0,0.0,False,False,False,False,False,False,$23.00,EXTRA FINE SUGAR BOWL (8.5OZ),
+NYC1,fishseddy.com,nyc_based,https://www.fishseddy.com/products/funny-little-trays-guest-check-4-5x6-5,match,raw,24.0,24,0.0,0.0,False,False,False,False,False,False,$24.00,"FUNNY LITTLE TRAYS - GUEST CHECK (4.5""x6.5"")",
+NYC1,faoschwarz.com,nyc_based,https://faoschwarz.com/products/little-garden-designer,match,raw,100.0,100,0.0,0.0,False,False,False,False,False,False,Sale Price $100.00,Little Garden Designer Wooden Toy,False
+NYC1,faoschwarz.com,nyc_based,https://faoschwarz.com/products/wooden-putt-putt-golf-set,match,raw,89.0,89,0.0,0.0,False,False,False,False,False,False,Sale Price $89.00,Wooden Putt Putt Golf Set,False
+NYC1,faoschwarz.com,nyc_based,https://faoschwarz.com/products/bashful-luxe-bunny-nimbus,walled,,,,,,,,,True,False,,,,
+NYC1,harrys.com,nyc_based,https://www.harrys.com/en/products/full-body-freshness-set,match,raw,12.5,12.5,0.0,0.0,False,True,False,False,False,False,$12.50,Full Body Fresh|$12.50$14,
+NYC1,harrys.com,nyc_based,https://www.harrys.com/en/products/deodorant,match,raw,6.0,6,0.0,0.0,False,False,False,False,False,False,$6,Stone Deodorant | 48 HR Odor Control|$6,
+NYC1,harrys.com,nyc_based,https://www.harrys.com/en/products/original-value-pack,match,raw,16.0,16,0.0,0.0,False,True,False,False,False,False,$16,Harry's Original Value Pack|$16$19,
+NYC1,jbprince.com,nyc_independent,https://www.jbprince.com/products/sizzle-platter,match,raw,15.6,15.6,0.0,0.0,False,False,False,False,False,False,$15.60,Sizzle Platter - 11.5 inch,
+NYC1,jbprince.com,nyc_independent,https://www.jbprince.com/products/victorinox-compact-peeler,match,raw,18.0,18,0.0,0.0,False,False,False,False,False,False,$18.00,Victorinox Compact Peeler,
+NYC1,jbprince.com,nyc_independent,https://www.jbprince.com/products/silform-mini-round-tartlets,match,raw,86.0,86,0.0,0.0,False,False,False,False,False,False,$86.00,Silform Mini Round Tartlets - 60 Molds,
+NYC1,glossier.com,nyc_based,https://www.glossier.com/en-tt/products/stretch-fluid-foundation,match,raw,34.0,34,0.0,0.0,False,False,False,False,False,False,$34,Stretch Fluid Foundation,
+NYC1,glossier.com,nyc_based,https://www.glossier.com/products/creme-de-you,match,raw,45.0,45,0.0,0.0,False,False,False,False,False,False,$45,Crème de You,
+NYC1,glossier.com,nyc_based,https://www.glossier.com/en-tt/products/body-hero-dry-touch-oil-mist,match_variant,raw,239.0,30,209.0,696.7,True,False,False,False,False,False,$30,Body Hero Dry-Touch Oil Mist,
+NYC1,joecoffeecompany.com,nyc_independent,https://joecoffeecompany.com/products/holiday-box-set-copy,match,raw,38.0,38,0.0,0.0,False,True,True,False,False,False,$38.00,Women Produced Tasting Trio,False
+NYC1,joecoffeecompany.com,nyc_independent,https://joecoffeecompany.com/products/breville-r-barista-express-r-espresso-machine,match,raw,699.95,699.95,0.0,0.0,False,False,False,False,False,False,$699.95,Breville ® Barista Express ® Espresso Machine,False
+NYC1,joecoffeecompany.com,nyc_independent,https://joecoffeecompany.com/products/joe-coffee-sticker,match,raw,2.0,2,0.0,0.0,False,False,False,False,False,False,$2.00,Joe Coffee Sticker,False
+NYC1,kiddingaroundtoys.com,nyc_independent,https://kiddingaroundtoys.com/products/eloise-tin-tea-set,match,raw,39.99,39.99,0.0,0.0,False,False,False,False,False,False,$39.99,ELOISE TIN TEA SET,
+NYC1,kiddingaroundtoys.com,nyc_independent,https://kiddingaroundtoys.com/products/the-bad-seed,match,raw,19.99,19.99,0.0,0.0,False,False,False,False,False,False,$19.99,THE BAD SEED,
+NYC1,kiddingaroundtoys.com,nyc_independent,https://kiddingaroundtoys.com/products/rainbow-activity-spiral-stroller-toy,match,raw,19.99,19.99,0.0,0.0,False,False,False,False,False,False,$19.99,Rainbow Activity Spiral Stroller Toy,
+NYC1,korin.com,nyc_independent,https://www.korin.com/HNE-SAYA-P-150,match,raw,29.5,29.5,0.0,0.0,False,False,False,False,False,False,$29.50,"Nenox Magnolia Wood Knife Sheath / Saya Cover for Petty 5.9"" (15cm)",
+NYC1,korin.com,nyc_independent,https://www.korin.com/HNE-SAYA-P-100,match,raw,29.5,29.5,0.0,0.0,False,False,False,False,False,False,$29.50,"Nenox Magnolia Wood Knife Sheath / Saya Cover for Paring 4.0"" (10cm)",
+NYC1,korin.com,nyc_independent,https://www.korin.com/HA-SAYA-P-120,match,raw,18.5,18.5,0.0,0.0,False,False,False,False,False,False,$18.50,"Poplar Wood Knife Sheath / Saya Cover for Petty / Utility Knife 4.7"" (12cm)",
+NYC1,jcrew.com,nyc_based,https://www.jcrew.com/p/womens/categories/clothing/shorts/3-inch-inseam/tap-short-in-pineapple-garden-print-cotton-poplin/CV081,error,,,,,,,,,False,False,,,,
+NYC1,jcrew.com,nyc_based,https://www.jcrew.com/p/girls/categories/clothing/bottoms/denim/girls-island-denim-short/BO123,error,,,,,,,,,True,False,,,,
+NYC1,jcrew.com,nyc_based,https://www.jcrew.com/p/womens/categories/accessories/home/loyalty-gwp-cedar-sweater-comb/CV256,match,raw,28.0,28,0.0,0.0,False,False,False,True,True,,$28,Loyalty GWP cedar sweater comb,
+NYC1,kith.com,nyc_based,https://kith.com/products/pierre-balmain-logo-crewneck-black,match,raw,140.0,140,0.0,0.0,False,True,False,False,False,False,$140.00,Pierre Balmain Logo Crewneck,
+NYC1,kith.com,nyc_based,https://kith.com/products/off-white-tee-white,match,raw,247.0,247,0.0,0.0,False,False,False,False,False,False,$247.00,Tee,
+NYC1,kith.com,nyc_based,https://kith.com/products/norse-projects-ro-sweatpant-grey,match,raw,73.0,73,0.0,0.0,False,True,False,False,False,False,$73.00,Ro Sweatpant,
+NYC1,maindragmusic.com,nyc_independent,https://maindragmusic.com/products/right-on-funky-series-hot-wheels-black-made-with-recycled-tires,match,raw,69.99,69.99,0.0,0.0,False,False,False,False,False,False,Sale price $69.99,Right On! Funky Series - Hot Wheels Black. Made with recycled tires!,False
+NYC1,maindragmusic.com,nyc_independent,https://maindragmusic.com/products/used-burson-audio-conductor-usb-dac-160d-headphone-amppre-amp,match,raw,1099.0,1099,0.0,0.0,False,False,False,False,False,False,"Sale price $1,099.00",Used Burson Audio Conductor USB DAC 160D Headphone Amp/pre-Amp,False
+NYC1,maindragmusic.com,nyc_independent,https://maindragmusic.com/products/boss-dd-3t,match,raw,154.99,154.99,0.0,0.0,False,False,False,False,False,False,Sale price $154.99,BOSS DD-3T Digital Delay,False
+NYC1,maryarnoldtoys.com,nyc_independent,https://maryarnoldtoys.com/products/pop-n-play-animal-friends,match,raw,32.0,32,0.0,0.0,False,False,False,False,False,False,$32.00,Pop 'N Play Animal Friends,
+NYC1,maryarnoldtoys.com,nyc_independent,https://maryarnoldtoys.com/products/blue-ogobolli-squishy-rattle-ball,match,raw,12.0,12,0.0,0.0,False,False,False,False,False,False,$12.00,BLUE OGOBOLLI SQUISHY RATTLE BALL,
+NYC1,maryarnoldtoys.com,nyc_independent,https://maryarnoldtoys.com/products/rubiks-race-ace-edition-game,match,raw,26.0,26,0.0,0.0,False,False,False,False,False,False,$26.00,Rubik's Race Ace Edition Game,
+NYC1,midtowncomics.com,nyc_independent,https://www.midtowncomics.com/product/2548524#Captain-Marvel-Dark-Past-3-Cover-B-Variant-Victor-Adame-Minguez-Magic-The-Gathering-Cover,no_markup_price,,,,,,,True,False,False,False,False,$4.95,Captain Marvel Dark Past #3,
+NYC1,midtowncomics.com,nyc_independent,https://www.midtowncomics.com/product/2548940#Amazing-SpiderMan-Pocket-Book-Facsimile-Edition-TP,no_markup_price,,,,,,,True,False,False,False,False,$12.74,Amazing Spider-Man Pocket Book Facsimile Edition Vol 1 TP,
+NYC1,midtowncomics.com,nyc_independent,https://www.midtowncomics.com/product/2548579#Jeff-The-Land-Shark-Superstar-1-Cover-F-Variant-Blank-Cover,no_markup_price,,,,,,,True,False,False,False,False,$4.95,Jeff The Land Shark Superstar #1,
+NYC1,mackweldon.com,nyc_based,https://mackweldon.com/products/silver-jersey-button-up,error,,,,,,,,,False,False,,,,
+NYC1,mackweldon.com,nyc_based,https://mackweldon.com/products/silver-extended-crew-dress-sock,walled,,,,,,,,,False,False,,,,
+NYC1,mackweldon.com,nyc_based,https://mackweldon.com/products/18-hour-jersey-short,walled,,,,,,,,,False,False,,,,
+NYC1,madewell.com,nyc_based,https://www.madewell.com/p/womens/clothing/skirts/classic-mini-skirt-in-corduroy/OC156/,match,raw,98.0,98,0.0,0.0,False,True,False,False,False,False,$98,Classic Mini Skirt in Corduroy,
+NYC1,madewell.com,nyc_based,https://www.madewell.com/p/womens/shoes/sneakers/the-oaklynne-sneaker-in-nylon-amp-suede/OA567/,match,raw,89.99,89.99,0.0,0.0,False,True,False,False,False,False,$89.99 (39% off),The Oaklynne Sneaker,
+NYC1,madewell.com,nyc_based,https://www.madewell.com/p/womens/accessories/jewelry/necklaces/carabiner-paracord-charm-necklace/OB572/,match,raw,34.99,34.99,0.0,0.0,False,True,False,False,False,False,$34.99 (22% off),Carabiner Paracord Charm Necklace,
+NYC1,rag-bone.com,nyc_based,https://www.rag-bone.com/p/leo-felted-cashmere-beanie-RO7H26HKMCA_001.html,match,raw,278.0,278,0.0,0.0,False,False,False,False,False,False,$278.00,Leo Felted Cashmere Beanie,False
+NYC1,rag-bone.com,nyc_based,https://www.rag-bone.com/p/denim-cpo-shirt-RX2326HSHTU.html,match,raw,298.0,298,0.0,0.0,False,False,False,False,False,False,$298.00,Denim CPO Shirt,
+NYC1,rag-bone.com,nyc_based,https://www.rag-bone.com/p/tomlin-plaid-flannel-shirt-RVK426HSMCO_303.html,match,raw,268.0,268,0.0,0.0,False,False,False,False,False,False,$268.00,Tomlin Plaid Flannel Shirt,False
+NYC1,paragonsports.com,nyc_independent,https://paragonsports.com/products/5017_1030623_34,match,raw,69.0,69,0.0,0.0,False,False,False,False,False,False,$69.00,"Atom
+ 
+Sling
+ 
+8L",
+NYC1,paragonsports.com,nyc_independent,https://paragonsports.com/products/6612_678919_1,match,raw,69.99,69.99,0.0,0.0,False,False,False,False,False,False,$69.99,"6
+ 
+Lifting
+ 
+Belt",
+NYC1,paragonsports.com,nyc_independent,https://paragonsports.com/products/5_1086837_1,match,raw,55.0,55,0.0,0.0,False,False,False,False,False,False,$55.00,"Womens
+ 
+Swift
+ 
+Dri-Fit
+ 
+Tank
+ 
+Top",
+NYC1,renttherunway.com,nyc_based,https://www.renttherunway.com/c/dresses/active-sport-dresses/mini-active-sport-dresses,error,,,,,,,,,True,False,,,,
+NYC1,renttherunway.com,nyc_based,https://www.renttherunway.com/c/jumpsuits-rompers/formal-jumpsuits-rompers,error,,,,,,,,,True,False,,,,
+NYC1,renttherunway.com,nyc_based,https://www.renttherunway.com/c/jumpsuits-rompers/brown-jumpsuits-rompers,error,,,,,,,,,True,False,,,,
+NYC1,recordgrouch.com,nyc_independent,https://www.recordgrouch.com/shop-1/p/sombat-simla-master-of-bamboo-mouth-organ-isan-thailand-black-truffle,match,raw,35.0,35,0.0,0.0,False,False,False,False,False,False,$35.00,"Sombat Simla: Master Of Bamboo Mouth Organ - Isan, Thailand (Black Truffle)",
+NYC1,recordgrouch.com,nyc_independent,https://www.recordgrouch.com/shop-1/p/maggot-brain-issue-three-out-of-print,match,raw,25.0,25,0.0,0.0,False,False,False,False,False,False,$25.00,Maggot Brain No. 3 Dec Jan Feb 2021 (Third Man) OOP,
+NYC1,recordgrouch.com,nyc_independent,https://www.recordgrouch.com/shop-1/p/melvin-gibbs-anamibia-sessions-1-the-wave-editions-mego,match,raw,27.0,27,0.0,0.0,False,False,False,False,False,False,$27.00,Melvin Gibbs: Anamibia Sessions 1: The Wave [SIGNED COPIES!!!] (Editions Mego),
+NYC1,mtckitchen.com,nyc_independent,https://mtckitchen.com/products/janome-ceramic-sake-cup-1-7-fl-oz,error,,,,,,,,,False,False,,,,False
+NYC1,mtckitchen.com,nyc_independent,https://mtckitchen.com/products/bamboo-ice-tongs-7,error,,,,,,,,,False,False,,,,False
+NYC1,mtckitchen.com,nyc_independent,https://mtckitchen.com/products/datemaki-omelet-bamboo-makisu-11-8-x-11-8,error,,,,,,,,,False,False,,,,False
+NYC1,partnerscoffee.com,nyc_independent,https://www.partnerscoffee.com/products/honduras-san-francisco,markup_lower,raw,27.0,30,-3.0,-10.0,False,False,False,True,True,,$30.00,SAN FRANCISCO,False
+NYC1,partnerscoffee.com,nyc_independent,https://www.partnerscoffee.com/products/colombia-el-ramo-instant-specialty-coffee,markup_lower,raw,17.0,30,-13.0,-43.3,False,False,False,False,False,False,$30.00,EL RAMO,False
+NYC1,partnerscoffee.com,nyc_independent,https://www.partnerscoffee.com/products/burundi-bavyeyi,markup_lower,raw,28.0,30,-2.0,-6.7,False,False,False,False,False,False,$30.00,BAVYEYI,False
+NYC1,shopdogandco.com,nyc_independent,https://www.shopdogandco.com/products/rosie-bunny-bean-serape-blanket-in-pink-grey,match,raw,44.0,44,0.0,0.0,False,False,False,False,False,False,$44.00,Your Cart,
+NYC1,shopdogandco.com,nyc_independent,https://www.shopdogandco.com/products/fuzzyard-taco-harness,match,raw,20.0,20,0.0,0.0,False,False,False,False,False,False,$20.00,Your Cart,
+NYC1,shopdogandco.com,nyc_independent,https://www.shopdogandco.com/products/ware-of-the-dog-milk-carton-toy,match,raw,14.99,14.99,0.0,0.0,False,True,False,False,False,False,$14.99,Your Cart,
+NYC1,rudysmusic.com,nyc_independent,https://rudysmusic.com/products/bergantino-forte-bass-head,match,raw,1259.0,1259,0.0,0.0,False,False,False,False,False,False,"$1,259.00",Bergantino Forté D Bass Head,False
+NYC1,rudysmusic.com,nyc_independent,https://rudysmusic.com/products/m80-dual-electric-bass-case-jet-black,match,raw,379.99,379.99,0.0,0.0,False,False,False,False,False,False,$379.99,Mono M80 Dual Electric Bass Case (Jet Black),False
+NYC1,rudysmusic.com,nyc_independent,https://rudysmusic.com/products/sb59-v-rb-redburst,match,raw,2239.0,2239,0.0,0.0,False,False,False,False,False,False,"$2,239.00",Eastman SB59/v-RB Redburst,False
+NYC1,seycoffee.com,nyc_independent,https://www.seycoffee.com/products/2024-buncho-ethiopia,no_markup_price,,,,,,,False,False,False,False,False,$13.76/KG,,
+NYC1,seycoffee.com,nyc_independent,https://www.seycoffee.com/products/2024-gildardo-lopez-el-calamar-late-harvest-colombia,no_markup_price,,,,,,,False,False,False,False,False,$11.12/KG,,
+NYC1,seycoffee.com,nyc_independent,https://www.seycoffee.com/products/2026-william-ortiz-la-cabana-end-of-season-colombia,no_markup_price,,,,,,,,,False,False,,,,
+NYC1,shopugc.com,nyc_independent,https://shopugc.com/products/agrobrite-fluorescent-bulb,match,raw,17.99,17.99,0.0,0.0,False,False,False,False,False,False,$17.99 USD,AgroBrite Fluorescent Bulb,
+NYC1,shopugc.com,nyc_independent,https://shopugc.com/products/herb-smudge-stick-4-in,match,raw,8.0,8,0.0,0.0,False,False,False,False,False,False,$8.00 USD,"Herb Smudge Stick, 4 in",
+NYC1,shopugc.com,nyc_independent,https://shopugc.com/products/save-the-bees-wildflower-cups-12-pack,match,raw,5.0,5,0.0,0.0,False,False,False,False,False,False,$5.00 USD,Save the Bees Wildflower Grow Cup,
+NYC1,sohoartmaterials.com,nyc_independent,https://www.sohoartmaterials.com/products/holbein-designer-gouache-jaune-brillant-2,match,raw,9.53,9.53,0.0,0.0,False,False,False,False,False,False,$9.53,,
+NYC1,sohoartmaterials.com,nyc_independent,https://www.sohoartmaterials.com/products/escoda-double-thickness,match,raw,13.85,13.85,0.0,0.0,False,False,False,False,False,False,$13.85,,
+NYC1,sohoartmaterials.com,nyc_independent,https://www.sohoartmaterials.com/products/michael-harding-oil-paint-lamp-black-128,match,raw,14.65,14.65,0.0,0.0,False,False,False,False,False,False,$14.65,,
+NYC1,tshopny.com,nyc_independent,https://www.tshopny.com/teaware/p/handcarved-walnut-wood-coaster-wc2,match,raw,32.26,32.26,0.0,0.0,False,False,False,False,False,False,$32.26,Handcarved Walnut Wood coaster WC#2,
+NYC1,tshopny.com,nyc_independent,https://www.tshopny.com/shop/p/2008-manzhuan-raw-puerh-cake,match,raw,250.0,250,0.0,0.0,False,False,False,False,False,False,$250.00,2008 Manzhuan Raw Puerh Cake,
+NYC1,tshopny.com,nyc_independent,https://www.tshopny.com/shop/p/2012-mang-shui-raw-puerh,no_shown_price,raw,17.0,,,,False,,,False,False,,,2012 Mang Shui Raw Puerh 漭水生普洱,
+NYC1,varietycoffeeroasters.com,nyc_independent,https://varietycoffeeroasters.com/products/melitta-coffee-filters-4,match,raw,5.0,5,0.0,0.0,False,False,False,False,False,False,$5,Melitta Coffee Filters #4,
+NYC1,varietycoffeeroasters.com,nyc_independent,https://varietycoffeeroasters.com/products/patzibir,match,raw,24.0,24,0.0,0.0,False,False,False,False,False,False,$24,Patzibir,
+NYC1,varietycoffeeroasters.com,nyc_independent,https://varietycoffeeroasters.com/products/hariov60,match,raw,30.0,30,0.0,0.0,False,False,False,False,False,False,$30,Hario V60 Dripper,
+NYC1,stevemadden.com,nyc_based,https://www.stevemadden.com/products/mayven-camel-suede,error,,,,,,,,,False,False,,,,
+NYC1,stevemadden.com,nyc_based,https://www.stevemadden.com/products/lami-dark-taupe-suede,match,raw,69.99,69.99,0.0,0.0,False,True,True,False,False,False,$69.99,LAMI DARK TAUPE SUEDE,
+NYC1,stevemadden.com,nyc_based,https://www.stevemadden.com/products/bp405671-silver,match,raw,29.99,29.99,0.0,0.0,False,True,True,False,False,False,$29.99,CRESSA TOP SILVER,
+NYC1,thesill.com,nyc_independent,https://www.thesill.com/products/barbados-acerola-cherry-tree,error,,,,,,,,,True,False,,,,False
+NYC1,thesill.com,nyc_independent,https://www.thesill.com/products/be-my-valentine-duo,no_shown_price,raw,134.0,,,,False,,,False,False,,,Be My Valentine Duo,False
+NYC1,thesill.com,nyc_independent,https://www.thesill.com/products/petite-white-orchid,no_shown_price,raw,69.0,,,,False,,,False,False,,,Petite White Orchid,
+NYC1,whisknyc.com,nyc_independent,https://whisknyc.com/products/15-dough-whisk,match,raw,8.75,8.75,0.0,0.0,False,False,False,False,False,False,$8.75,"15"" Dough Whisk",
+NYC1,whisknyc.com,nyc_independent,https://whisknyc.com/products/1-5-quart-colombian-tagine-in-store-pick-up-only,match,raw,105.0,105,0.0,0.0,False,False,False,False,False,False,$105.00,1.5 quart Colombian Tagine - IN STORE PICK UP ONLY!,
+NYC1,whisknyc.com,nyc_independent,https://whisknyc.com/products/zwilling-j-a-henckels-vacuum-sealer-pump-set-of-4-bags,match,raw,100.0,100,0.0,0.0,False,False,False,False,False,False,$100.00,"Zwilling J.A. Henckels Vacuum Sealer Pump, set of 4 Bags",
+NYC1,zabars.com,nyc_independent,https://www.zabars.com/aviv-israeli-matzah-kosher-for-passover-1-lb/92AR00D.html,match,raw,8.98,8.98,0.0,0.0,False,False,False,False,False,False,$8.98,Aviv Passover Matzos (Kosher For Passover) - 1-lb,
+NYC1,zabars.com,nyc_independent,https://www.zabars.com/zabars-canvas-tote-bag-large-storefront/B11016J.html,match,raw,11.98,11.98,0.0,0.0,False,False,False,False,False,False,$11.98,Zabar's Canvas Tote Storefront (Large),
+NYC1,zabars.com,nyc_independent,https://www.zabars.com/zabars-slotted-turner/B1101BA.html,match,raw,5.98,5.98,0.0,0.0,False,False,False,False,False,False,$5.98,Zabar's Slotted Turner,
+NYC1,yosekastationery.com,nyc_independent,https://yosekastationery.com/products/toast-boy-pin,match,raw,8.5,8.5,0.0,0.0,False,False,False,False,False,False,$8.50,Toast Boy Pin,
+NYC1,yosekastationery.com,nyc_independent,https://yosekastationery.com/products/the-brass-clip-airplane,match,raw,21.0,21,0.0,0.0,False,False,False,False,False,False,$21.00,TRAVELER'S The Brass Clip - Airplane,
+NYC1,yosekastationery.com,nyc_independent,https://yosekastationery.com/products/apica-premium-c-d-notebook-a5-grid,match,raw,18.0,18,0.0,0.0,False,False,False,False,False,False,$18.00,Apica Premium C.D. Notebook - A5 - Grid,
+NYC1,veronicabeard.com,nyc_based,https://veronicabeard.com/products/corrie-kitten-heel-mule-chocolate,match,raw,119.0,119,0.0,0.0,False,True,False,True,True,,$119,Corrie Kitten-Heel Mule,
+NYC1,veronicabeard.com,nyc_based,https://veronicabeard.com/products/emil-cashmere-pullover-black,error,,,,,,,,,False,False,,,,
+NYC1,veronicabeard.com,nyc_based,https://veronicabeard.com/products/maray-tank-top-black,match,raw,67.0,67,0.0,0.0,False,True,False,False,False,False,$67,Maray Pintuck Camisole,
+NYC1,zola.com,nyc_based,https://www.zola.com/shop/product/stanley_one_latch_toolbox,match,raw,54.99,54.99,0.0,0.0,False,False,False,True,True,,$54.99,One Latch Toolbox,
+NYC1,zola.com,nyc_based,https://www.zola.com/shop/product/willowpark_matte1_flatware_1set5_silver,match_variant,raw,49.99,39.99,10.0,25.0,False,False,False,False,False,False,Our price $39.99,"Roe 5-Piece Flatware Set, Service for 1",
+NYC1,zola.com,nyc_based,https://www.zola.com/shop/product/yearday_glossy_big_plate_set4_moon,match,raw,70.0,70,0.0,0.0,False,False,False,False,False,False,$70,"Glossy Dinner Plate, Set of 4",
+NYC1,zoomiesnyc.com,nyc_independent,https://zoomiesnyc.com/products/cabana-brown-leash,match,raw,40.0,40,0.0,0.0,False,False,False,False,False,False,$40.00,,
+NYC1,zoomiesnyc.com,nyc_independent,https://zoomiesnyc.com/products/garden-fresh-carrot-toy,match,raw,8.0,8,0.0,0.0,False,False,False,False,False,False,$8.00,,
+NYC1,zoomiesnyc.com,nyc_independent,https://zoomiesnyc.com/products/dog-perignonn-champagne-toy,match,raw,16.0,16,0.0,0.0,False,False,False,False,False,False,$16.00,,

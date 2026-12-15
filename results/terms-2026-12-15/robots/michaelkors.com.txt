@@ -1,0 +1,30 @@
+# US File
+
+User-agent: *
+Disallow: /account/
+Disallow: /Product-ShowQuickView
+Disallow: /cart/
+Disallow: /wishlist/
+Disallow: /*?start*
+Disallow: /*pmin*
+Disallow: /*pmax*
+Disallow: /*prefn*
+Disallow: /*prefv*
+Disallow: /*srule*
+Disallow: /*demandware.store*
+Disallow: /*spangle*
+
+User-agent: botify
+Disallow: /product/
+Disallow: /ca/en/product/
+Disallow: /ca/fr/produit/
+
+
+#en_US
+Sitemap: https://www.michaelkors.com/sitemap_index.xml
+#en_CA
+Sitemap: https://www.michaelkors.com/ca/en/sitemap_index.xml
+#fr_CA
+Sitemap: https://www.michaelkors.com/ca/fr/sitemap_index.xml
+#es_US
+Sitemap: https://www.michaelkors.com/us/es/sitemap_index.xml

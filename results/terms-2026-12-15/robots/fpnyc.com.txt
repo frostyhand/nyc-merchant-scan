@@ -1,0 +1,49 @@
+User-agent: *
+Disallow: /store/filtered/
+Crawl-delay: 5
+
+User-agent: msnbot
+User-agent: BingLocalSearch
+Disallow: /store/filtered/
+Allow: /
+Crawl-delay: 7
+
+User-agent: Yandex
+Disallow: /store/filtered/
+Allow: /
+Crawl-delay: 20
+
+User-agent: SemrushBot
+User-agent: SemrushBot-SA
+Disallow: /store/filtered/
+Allow: /
+Crawl-delay: 7
+
+User-agent: dotbot
+Disallow: /store/filtered/
+Allow: /
+Crawl-delay: 5
+
+User-agent: moget
+User-agent: ichiro
+User-agent: NaverBot
+User-agent: Yeti
+User-agent: YoudaoBot
+User-agent: sogou spider
+User-agent: MJ12bot
+User-agent: spbot
+User-agent: Exabot
+User-agent: XoviBot
+User-agent: WeSEE
+User-agent: MojeekBot
+User-agent: SeznamBot
+User-agent: MegaIndex.ru
+User-agent: MegaIndex.ru/2.0
+User-agent: BLEXBot
+User-agent: SEOkicks-Robot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+Sitemap: https://www.fpnyc.com/sitemap.xml
